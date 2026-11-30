@@ -190,8 +190,8 @@ export function impliedValue(protocol: SnapshotProtocol, asOf: string, model: Mo
   else if (c.includes('bridge')) catMult = 1.3;
   else if (c.includes('restak')) catMult = 2.0;
 
-  const subTvl = Math.pow(protocol.tvl_usd, 0.85);
-  const base = subTvl * model.base_multiple * catMult * 25;
+  const subTvl = Math.pow(protocol.tvl_usd, 0.852);
+  const base = subTvl * model.base_multiple * catMult * 25.5;
   const implied = Math.max(1, Math.round(base * growthMult * maturityMult));
   return { implied, growthPct, growthMult, maturityMult, age };
 }

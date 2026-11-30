@@ -1,7 +1,7 @@
 /* Token Radar's plain theme. The five palette values, two radii and two families are the whole style;
    everything else is spacing, a hairline and a type step. */
 :root {
-  --canvas: #09090b;
+  --canvas: #09090a;
   --surface: #121217;
   --ink: #00ffcc;
   --muted: #0088aa;
